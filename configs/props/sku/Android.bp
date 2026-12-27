@@ -1,0 +1,11 @@
+prebuilt_etc {
+    name: "SM-A556B.prop",
+    src: ":empty_file",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "SM-A556E.prop",
+    src: "SM-A556E.prop",
+    device_specific: true,
+}

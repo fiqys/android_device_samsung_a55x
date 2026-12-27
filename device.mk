@@ -298,6 +298,11 @@ PRODUCT_PACKAGES += \
 
 $(call soong_config_set,cbd,protocol,sipc)
 
+# SKU
+PRODUCT_PACKAGES += \
+    SM-A556B.prop \
+    SM-A556E.prop
+
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.samsung-multihal \
