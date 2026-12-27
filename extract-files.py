@@ -59,6 +59,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('gps.rose.sh', 'gps.sh')
         .regex_replace(r'\n\non [\s\S]*', '')
         .regex_replace('.lsi.rose', ''),
+    'vendor/lib64/libssl-v34.so': blob_fixup()
+        .replace_needed('libcrypto.so', 'libcrypto-v34.so'),
     'vendor/etc/init/init.exynos.wifi.rc': blob_fixup()
         .regex_replace(r'.*:.*', 'on fs'),
     'vendor/etc/init/init.nfc.samsung.rc': blob_fixup()
