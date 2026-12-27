@@ -328,7 +328,7 @@ vendor/firmware/RTP_41.bin
 vendor/firmware/RTP_5.bin
 
 # VNDK - from prebuilts/vndk/v34 - android-17.0.0_r1
-vendor/lib64/libcryptx.so;FIX_SONAME|645314168ce45185344f03e86cebd9363791eee1|24151524870d9083332f9417b4fd65f9f64a095c
+vendor/lib64/libcrypto-v34.so;FIX_SONAME|645314168ce45185344f03e86cebd9363791eee1|3bf1f817e764ed8eee9e9c85a06ef68ce5b2dc0f
 
 # Wi-Fi - Configuration
 vendor/etc/wifi/p2p_supplicant_overlay.conf

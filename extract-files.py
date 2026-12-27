@@ -48,7 +48,7 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('gps.rose.kdi', 'gps.kdi')
         .regex_replace('product.odm.name', 'vendor.gnss.variant'),
     'vendor/bin/hw/gpsd_K44': blob_fixup()
-        .binary_regex_replace(b'libcrypto.so', b'libcryptx.so'),
+        .replace_needed('libcrypto.so', 'libcrypto-v34.so'),
     (
         'vendor/etc/init/init.gps.rose.rc',
         'vendor/etc/init/vendor.samsung.hardware.gnss-service.rc'
@@ -79,7 +79,7 @@ blob_fixups: blob_fixups_user_type = {
             '1f 7d 00 a9 1f 09 00 f9 c0 03 5f d6 61 00 80 52 42 00 7d b2 28 00 80 52 eb ff ff 17 f3 03 00 aa f4 03 08 aa')
         .add_needed('libui_shim.so'),
     'vendor/lib64/libskeymint_cli.so': blob_fixup()
-        .replace_needed('libcrypto.so', 'libcryptx.so'),
+        .replace_needed('libcrypto.so', 'libcrypto-v34.so'),
     'vendor/lib64/libsec-ril-impl.so': blob_fixup()
         # Always emit uiccApplicationsEnablementChanged
         .sig_replace('1f 00 08 6b ab 01 00 54', '1f 00 08 6b 1f 20 03 d5')
