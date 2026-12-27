@@ -1,0 +1,26 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Proprietary Files - blobs are from the release mentioned in proprietary-files.txt, unless pinned
+
+# GNSS
+bin/gps.rose.sh:vendor/bin/gps.rose.sh
+bin/gpsd_K44:vendor/bin/gpsd_K44
+bin/vendor.samsung.hardware.gnss.lsi.rose-service:vendor/bin/vendor.samsung.hardware.gnss.lsi.rose-service
+lib64/gnss_aidl_lib.so:vendor/lib64/gnss_aidl_lib.so
+lib64/libwrappergps.so:vendor/lib64/libwrappergps.so
+lib64/vendor.samsung.hardware.gnss-V3-ndk.so:vendor/lib64/vendor.samsung.hardware.gnss-V3-ndk.so
+
+# GNSS - Configuration
+etc/cfg/gps.rose.cfg:vendor/etc/gnss/gps.rose.cfg
+etc/ca.pem:vendor/etc/gnss/ca.pem
+
+# GNSS - Firmware
+etc/firmware/firmware_signed_a55xnaxx.bin:vendor/firmware/gnss/firmware_signed_a55xnaxx.bin
+etc/firmware/firmware_signed_a55xnsxx.bin:vendor/firmware/gnss/firmware_signed_a55xnsxx.bin
+
+# GNSS - Init
+etc/init.gps.rose.apex.sh.rc:vendor/etc/init/init.gps.rose.apex.sh.rc
+etc/vendor.samsung.hardware.gnss.lsi.rose-service.rc:vendor/etc/init/vendor.samsung.hardware.gnss.lsi.rose-service.rc
