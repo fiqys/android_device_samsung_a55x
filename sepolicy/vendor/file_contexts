@@ -16,8 +16,8 @@
 
 # GPS
 /dev/gnss_ipc                                                                                   u:object_r:gps_device:s0
-/vendor/bin/hw/gps.sh                                                                           u:object_r:gpsd_exec:s0
-/vendor/bin/hw/gpsd_K44                                                                         u:object_r:gpsd_exec:s0
+/vendor/bin/gps.rose.sh                                                                         u:object_r:gpsd_exec:s0
+/vendor/bin/gpsd_K44                                                                            u:object_r:gpsd_exec:s0
 
 # Graphics
 /dev/dmabuf_trace                                                                               u:object_r:dmabuf_trace_device:s0
@@ -57,7 +57,7 @@
 
 # Vendor Services
 /vendor/bin/hw/android.hardware.graphics.allocator-aidl-service-sgr                             u:object_r:hal_graphics_allocator_default_exec:s0
-/vendor/bin/hw/vendor.samsung.hardware.gnss-service                                             u:object_r:hal_gnss_default_exec:s0
+/vendor/bin/vendor.samsung.hardware.gnss.lsi.rose-service                                       u:object_r:hal_gnss_default_exec:s0
 /vendor/bin/init.insmod.sh                                                                      u:object_r:vendor_insmod_exec:s0
 
 # Wakeup
